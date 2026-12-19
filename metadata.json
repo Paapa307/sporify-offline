@@ -1,0 +1,6 @@
+{
+  "name": "WaveDesk",
+  "description": "Desktop music player and media downloader with Spotify and YouTube plugins, local audio library, 10-band equalizer, and playlist manager.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
